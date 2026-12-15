@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asad Ayub</title>
+<meta name="claude:search" content="A personal academic homepage for a computer science undergraduate, listing research interests, a publication, research experience, projects and education. It reads like a clean journal page with a pale pink header band, a large serif name, outlined contact links and a short bio beside the name. Also known as a researcher profile, academic portfolio or personal website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141113);--ink:light-dark(#1a1817,#f1ecea);--mut:light-dark(#5f5a57,#b3aaa6);--rule:light-dark(#efe5e1,#2e2628);--acc:light-dark(#990f3d,#ff8fab);--band:light-dark(#ffe3dc,#2a1c1f);--card:light-dark(#fff6f3,#36262b);--line:light-dark(#d9b3a8,#5e454c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,"Times New Roman",serif;font-weight:500;line-height:1.05;margin:0}
+a{color:var(--acc);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(5vw,16px)}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{background:var(--band);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px}
+nav b{flex:none;font-family:Spectral,Georgia,serif;font-weight:600;font-size:19px;white-space:nowrap;padding-block:12px}
+nav .scroll{display:flex;gap:4px;margin-inline-start:auto;scrollbar-width:none}
+nav .scroll a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:12px 10px;opacity:.8}
+nav .scroll a:hover{opacity:1;color:var(--acc);text-decoration:underline}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:5}}
+</style>
+<nav aria-label="Sections">
+  <div class="wrap">
+    <b>Asad Ayub</b>
+    <div class="scroll">
+      <a href="#about">About</a><a href="#interests">Interests</a><a href="#publication">Publication</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#education">Education</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+header{background:var(--band);padding-block:clamp(32px,5vw,72px)}
+header .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,5vw,72px);align-items:center}
+.bio p{color:var(--ink);font-size:17px;margin:0 0 14px;max-width:62ch}
+.bio p:last-child{margin-bottom:0}
+header h1{font-size:clamp(40px,6vw,56px)}
+@media(max-width:760px){header .wrap{grid-template-columns:minmax(0,1fr)}}
+header .lede{font-family:Spectral,Georgia,serif;font-size:clamp(20px,2.2vw,24px);line-height:1.35;margin:18px 0 14px;color:var(--ink);max-width:36ch}
+header p{margin:0 0 8px;color:var(--mut)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--acc);color:var(--bg);font-weight:600;font-size:15px;text-decoration:none}
+.links a.ghost{background:transparent;color:var(--acc);box-shadow:inset 0 0 0 1.5px var(--acc)}
+.links a:hover{text-decoration:underline}
+</style>
+<header id="about">
+  <div class="wrap">
+    <div>
+      <h1>Asad Ayub</h1>
+      <p class="lede">Undergraduate researcher at LUMS</p>
+      <div class="links">
+        <a class="ghost" href="mailto:27100413@lums.edu.pk">Email</a>
+        <a class="ghost" href="https://github.com/AsadAyub947">GitHub</a>
+        <a class="ghost" href="https://www.linkedin.com/in/asad-ayub-b34239335/">LinkedIn</a>
+      </div>
+    </div>
+    <div class="bio">
+      <p>I am a final-year computer science student at the Lahore University of Management Sciences (LUMS). My work sits between networked systems and machine learning: I measure how real networks behave, and I build ML systems that run efficiently on constrained hardware.</p>
+      <p>Most recently, I co-authored a measurement study of why Pakistan's national internet exchange goes unused, published at ACM AINTEC '26. Alongside research, I founded NextGenCoderz, which runs free coding bootcamps for students in underserved communities.</p>
+    </div>
+  </div>
+</header>
+
+<style>
+main section{padding-block:clamp(32px,4.5vw,60px);border-top:1px solid var(--rule)}
+main section:first-child{border-top:0}
+main h2{font-size:clamp(30px,3.6vw,40px);margin-bottom:22px}
+main p{margin:0 0 14px;max-width:68ch}
+.ints{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px clamp(24px,4vw,56px)}
+.ints li{padding-inline-start:18px;position:relative}
+.ints li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.ints b{display:block;font-weight:600}
+.ints span{color:var(--mut);font-size:15px}
+@media(max-width:760px){.ints{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="wrap">
+
+<section id="interests">
+  <h2>Research interests</h2>
+  <ul class="ints">
+        <li><b>Networked systems and Internet measurement</b><span>How routing really behaves in under-measured networks, from RIPE Atlas probes and traceroutes.</span></li>
+        <li><b>Systems for ML</b><span>Efficient on-device inference: neural architecture search, quantization, ONNX and TensorRT.</span></li>
+        <li><b>Energy- and carbon-aware computing</b><span>Running and scheduling ML workloads with less energy and carbon.</span></li>
+        <li><b>Computing for low-resource settings</b><span>Health and education tools that work without reliable connectivity.</span></li>
+      </ul>
+</section>
+
+<style>
+.pub{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;align-items:start}
+.tag{font-size:14px;color:var(--mut)}
+.pub .venue{display:inline-block;font-weight:600;color:var(--acc);font-size:15px}
+.pub h3{font-size:clamp(22px,2.4vw,26px);line-height:1.2;margin:0 0 10px}
+.pub p{color:var(--mut);margin-bottom:12px}
+.pub p b{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--acc);font-weight:600;font-size:15px;text-decoration:none}
+.btn:hover{background:var(--acc);color:var(--bg)}
+@media(max-width:760px){.pub{grid-template-columns:minmax(0,1fr);gap:8px}}
+</style>
+<section id="publication">
+  <h2>Publication</h2>
+  <div class="pub">
+    <div><span class="venue">AINTEC '26</span><div class="tag">ACM, Taipei, Dec 2026</div></div>
+    <div>
+      <h3>The Local Path Not Taken: Traffic Tromboning and Routing Inefficiency in Pakistan</h3>
+      <p>R. Atif, S. Salman, M. S. Ilyas, A. Iqbal, Q. Lone, and <b>A. Ayub</b>. Asian Internet Engineering Conference (AINTEC '26), ACM.</p>
+      <a class="btn" href="https://doi.org/10.1145/3858062.3858397">DOI: 10.1145/3858062.3858397</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.list{display:grid;gap:26px}
+.ent{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px}
+.ent.one{grid-template-columns:minmax(0,1fr)}
+.ent h3{font-family:Inter,system-ui,sans-serif;font-size:17px;font-weight:600;line-height:1.35;margin:0 0 2px}
+.ent .role{color:var(--mut);font-size:15px;margin:0 0 8px}
+.ent p{margin:0 0 6px}
+.ent .gh{font-size:15px;font-weight:600}
+@media(max-width:760px){.ent{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section id="research">
+  <h2>Research experience</h2>
+  <div class="list">
+    <div class="ent one">
+      <div>
+        <h3>“The Local Path Not Taken” (PakNetIXP), SIA Lab, LUMS</h3>
+        <p class="role">Research Assistant, supervised by Dr. Saqib Ilyas</p>
+        <p>Co-authored a network measurement study of why Pakistan's national internet exchange point goes unused. Deployed RIPE Atlas probes across Pakistani ISPs and analyzed 200,000+ traceroutes to characterize inter-ISP routing paths and traffic tromboning. Paper published at ACM AINTEC '26.</p>
+      </div>
+    </div>
+    <div class="ent one">
+      <div>
+        <h3>FRM Project, Computer Vision and Graphics Lab, LUMS</h3>
+        <p class="role">Research Assistant, supervised by Dr. Murtaza Taj</p>
+        <p>Cross-architecture optimization research deploying NAS-optimized neural networks on resource-constrained edge devices with heterogeneous kernel architectures. Developed and ran neural architecture search scripts across 3+ devices and multiple inference frameworks (ONNX, TensorRT), benchmarking latency, throughput, and memory use.</p>
+      </div>
+    </div>
+    <div class="ent one">
+      <div>
+        <h3>On-Device Speech Recognition for Low-Resource Languages, AI Hub, LUMS</h3>
+        <p class="role">Research Assistant, supervised by Dr. Murtaza Taj</p>
+        <p>Part of a maternal-health effort to run ML on low-cost phones. We study how compressing speech-recognition models (int8, int4, int2) and running them on a phone change the kinds of errors they make in Urdu, Sindhi, Pashto, and Punjabi, comparing four models (SeamlessM4T, Whisper, Omnilingual, MMS) with the error taxonomy from a LUMS Interspeech 2026 paper.</p>
+      </div>
+    </div>
+    <div class="ent one">
+      <div>
+        <h3>CHISEL Lab, LUMS</h3>
+        <p class="role">Research Assistant, supervised by Dr. Suleman Shahid</p>
+        <p>Working on a language-acquisition study of how children who already speak Urdu can learn to read it in Urdu script, using Roman Urdu transliteration as a temporary bridge. The study compares direct Urdu-script instruction, persistent transliteration, and adaptive transliteration that children can restore on request, measuring independent reading on a delayed test.</p>
+      </div>
+    </div>
+    <div class="ent one">
+      <div>
+        <h3>Internet, Data &amp; Society Lab (IDSL), LUMS</h3>
+        <p class="role">Research Intern</p>
+        <p>Verified 100+ high-stakes claims on the 2025 India–Pakistan conflict, building a cross-referenced primary-source repository, and analyzed engagement-based spread across Instagram, Facebook, X, and YouTube.</p>
+      </div>
+    </div>
+    <div class="ent one">
+      <div>
+        <h3>CISPA Helmholtz Center for Information Security, Germany (remote)</h3>
+        <p class="role">Data Curation Collaborator</p>
+        <p>Worked with CISPA researchers on a food-trade dataset: ran a range of scripts for exploratory data analysis (EDA), then used the observations to guide the dataset's preprocessing and quality validation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="list">
+    <div class="ent one">
+      <div>
+        <h3>Fault-tolerant replicated key-value store with Raft (Go)</h3>
+        <p>Built a concurrent key-value server in Go, first over TCP sockets and then over RPC (net/rpc), coordinating all database access through goroutines, channels, and select with no locks. Each client gets a bounded 500-message outgoing queue so slow readers cannot stall the server. Implemented Raft leader election that elects a new leader within 5 seconds of a leader failure or network partition; now extending it with log replication and crash recovery.</p>
+      </div>
+    </div>
+    <div class="ent one">
+      <div>
+        <h3>TB-ViTAR: iterative spatially grounded reasoning for TB diagnosis</h3>
+        <p>Combined Think-Act-Rethink-Answer iterative reasoning with per-step process-reward GRPO to diagnose tuberculosis and localize lesions in chest X-rays, fine-tuning Qwen2-VL-2B with LoRA. Across 6 configurations on TBX11K (8,400 X-rays), the ResNet-50 baseline reached 97.1% accuracy and the top VLM 92% accuracy with 90.8% sensitivity; process rewards gave a 47% stronger training signal than outcome-only GRPO.</p>
+        <a class="gh" href="https://github.com/AsadAyub947/TB-Vitar">GitHub</a>
+      </div>
+    </div>
+    <div class="ent one">
+      <div>
+        <h3>LLM post-training: DPO, PPO and GRPO</h3>
+        <p>Found and fixed three seeded defects in the DPO, PPO, and GRPO objectives, with unit tests for each. Fixed training-stack issues: re-enabled the KV cache during generation and kept critic weights in fp32 to avoid AdamW epsilon underflow in fp16.</p>
+        <a class="gh" href="https://github.com/AsadAyub947/pa2-llm-posttraining">GitHub</a>
+      </div>
+    </div>
+    <div class="ent one">
+      <div>
+        <h3>Learning beyond IID: domain shift and open-set recognition</h3>
+        <p>Compared post-hoc open-set scores (MSP, MLS, Energy, Mahalanobis) with trained methods (GCSC, PROSER) using CIFAR-10 as known and CIFAR-100 as unknown classes, and implemented domain adaptation (DAN, DANN, CDAN) and domain generalization (SAM) on PACS with an unseen Sketch domain.</p>
+        <a class="gh" href="https://github.com/AsadAyub947/pa1-beyond-iid">GitHub</a>
+      </div>
+    </div>
+    <div class="ent one">
+      <div>
+        <h3>Structure-from-Motion pipeline</h3>
+        <p>Full SfM pipeline in Python: SIFT matching with Lowe's ratio test, RANSAC essential-matrix estimation, triangulation, incremental reconstruction with PnP, and bundle adjustment, exporting colored point clouds.</p>
+      </div>
+    </div>
+    <div class="ent one">
+      <div>
+        <h3>Project Bol: voice-first English learning app</h3>
+        <p>Ran end-to-end UX research across Lahore public schools, collecting 100+ survey responses and running 24 semi-structured interviews. The research showed that speaking anxiety and fear of peer judgment, not vocabulary, were the main barrier to spoken English among middle schoolers.</p>
+        <p>In response, designed a voice-first, gamified mobile app built around a virtual pet whose health depends entirely on the student's spoken input, giving anxious students a judgment-free way to practise speaking aloud. Iterated from paper prototypes to high-fidelity Figma designs, guided by affinity mapping and scenario-based storyboarding.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="ent">
+    <div class="tag">Aug 2023 – May 2027 (expected)</div>
+    <div>
+      <h3>Lahore University of Management Sciences (LUMS), Lahore, Pakistan</h3>
+      <p class="role">Bachelor of Science in Computer Science</p>
+      <p><b>Relevant coursework:</b> Distributed Systems, Computer Architecture, Operating Systems, Network-Centric Computing, AI on Edge Devices, Agentic AI Systems with LLMOps (A+), Algorithms, Probability, Linear Algebra, Deep Learning, Foundations of Generative AI, Human-Computer Interaction and Design.</p>
+    </div>
+  </div>
+</section>
+
+
+</main>
+
+<style>
+footer{background:var(--band);border-top:1px solid var(--line);padding-block:28px;margin-top:24px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:15px}
+</style>
+<footer>
+  <div class="wrap">
+    <span>Asad Ayub · 27100413@lums.edu.pk</span>
+    <span><a href="https://github.com/AsadAyub947">GitHub</a> · <a href="https://www.linkedin.com/in/asad-ayub-b34239335/">LinkedIn</a> · Last updated December 2026</span>
+  </div>
+</footer>
+
+</body>
+</html>
